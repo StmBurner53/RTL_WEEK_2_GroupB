@@ -1,5 +1,4 @@
 # RTL Week 2 Assignment - Group B
-**Program:** Asmicore Academic Engagement Program  
 ## Project Overview
 This repository contains the Week 2 assignment for Group B. The project focuses on automated preprocessing, parsing, and analysis of SystemVerilog hardware designs using Python. It includes a complete directory structure for RTL files, automated scripts, generated outputs, and documentation for AMBA (AHB/APB) and SPI protocols.
 
