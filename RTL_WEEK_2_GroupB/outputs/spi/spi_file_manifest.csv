@@ -1,0 +1,4 @@
+filename,filetype,role,dependencies,full_path
+.gitignore,other,non-rtl,none,rtl/spi/SPI\.gitignore
+Makefile,other,non-rtl,none,rtl/spi/SPI\Makefile
+README.md,other,non-rtl,none,rtl/spi/SPI\README.md

@@ -1,0 +1,7 @@
+filename,filetype,role,dependencies,full_path
+AHB_DUT.sv,SystemVerilog,top_module,none,rtl/ahb/AMBA/AHB\AHB_DUT.sv
+AHB_IF.sv,SystemVerilog,interconnect,none,rtl/ahb/AMBA/AHB\AHB_IF.sv
+AHB_TB.sv,SystemVerilog,testbench,none,rtl/ahb/AMBA/AHB\AHB_TB.sv
+AHB_master.sv,SystemVerilog,submodule_master,none,rtl/ahb/AMBA/AHB\AHB_master.sv
+AHB_slave.sv,SystemVerilog,submodule_slave,none,rtl/ahb/AMBA/AHB\AHB_slave.sv
+wave_AHB.do,other,non-rtl,none,rtl/ahb/AMBA/AHB\wave_AHB.do

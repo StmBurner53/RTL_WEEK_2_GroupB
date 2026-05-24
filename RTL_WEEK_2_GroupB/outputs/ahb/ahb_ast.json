@@ -1,0 +1,86 @@
+{
+  "protocol": "ahb",
+  "module_name": "AHB_DUT",
+  "parameters": [
+    {
+      "name": "ADDR_WIDTH",
+      "value": "32"
+    },
+    {
+      "name": "DATA_WIDTH",
+      "value": "32"
+    },
+    {
+      "name": "MEMORY_DEPTH",
+      "value": "512"
+    },
+    {
+      "name": "SLAVE_COUNT",
+      "value": "2"
+    },
+    {
+      "name": "WAIT_WRITE",
+      "value": "0"
+    },
+    {
+      "name": "WAIT_READ",
+      "value": "0"
+    },
+    {
+      "name": "REGISTER_SELECT_BITS",
+      "value": "12"
+    },
+    {
+      "name": "SLAVE_SELECT_BITS",
+      "value": "20"
+    }
+  ],
+  "ports": [
+    {
+      "name": "i_hclk",
+      "direction": "input",
+      "width": 1
+    },
+    {
+      "name": "i_hreset",
+      "direction": "input",
+      "width": 1
+    },
+    {
+      "name": "i_start_0",
+      "direction": "input",
+      "width": 1
+    },
+    {
+      "name": "i_hburst",
+      "direction": "input",
+      "width": 3
+    },
+    {
+      "name": "i_hwrite_0",
+      "direction": "input",
+      "width": 1
+    },
+    {
+      "name": "i_hsize_0",
+      "direction": "input",
+      "width": 3
+    },
+    {
+      "name": "o_hready",
+      "direction": "output",
+      "width": 1
+    },
+    {
+      "name": "to",
+      "direction": "output",
+      "width": 1
+    }
+  ],
+  "submodule_instances": [],
+  "always_blocks": [],
+  "detected_state_names": [
+    "IDLE",
+    "BUSY"
+  ]
+}

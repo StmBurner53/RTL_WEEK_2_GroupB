@@ -1,0 +1,33 @@
+{
+  "protocol": "AHB",
+  "clocks": [
+    {
+      "name": "i_hclk",
+      "direction": "input",
+      "usage": []
+    }
+  ],
+  "resets": [
+    {
+      "name": "i_hreset",
+      "polarity": "active_high",
+      "type": "synchronous",
+      "in_sensitivity_list": false,
+      "sample_reset_values": []
+    },
+    {
+      "name": "i_hburst",
+      "polarity": "active_high",
+      "type": "synchronous",
+      "in_sensitivity_list": false,
+      "sample_reset_values": []
+    }
+  ],
+  "always_ff_blocks": [],
+  "summary": {
+    "clock_count": 1,
+    "reset_count": 2,
+    "reset_type": "synchronous",
+    "always_ff_block_count": 0
+  }
+}

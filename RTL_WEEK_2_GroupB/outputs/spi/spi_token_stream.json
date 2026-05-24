@@ -1,0 +1,1831 @@
+{
+  "protocol": "spi",
+  "total_tokens": 365,
+  "tokens": [
+    {
+      "type": "KEYWORD",
+      "value": "module",
+      "line": 1
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "spi",
+      "line": 1
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 1
+    },
+    {
+      "type": "KEYWORD",
+      "value": "input",
+      "line": 2
+    },
+    {
+      "type": "KEYWORD",
+      "value": "wire",
+      "line": 2
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "clk",
+      "line": 2
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 2
+    },
+    {
+      "type": "KEYWORD",
+      "value": "input",
+      "line": 3
+    },
+    {
+      "type": "KEYWORD",
+      "value": "wire",
+      "line": 3
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "rst",
+      "line": 3
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 3
+    },
+    {
+      "type": "KEYWORD",
+      "value": "input",
+      "line": 4
+    },
+    {
+      "type": "KEYWORD",
+      "value": "wire",
+      "line": 4
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 4
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "2",
+      "line": 4
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 4
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 4
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 4
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "addr",
+      "line": 4
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 4
+    },
+    {
+      "type": "KEYWORD",
+      "value": "input",
+      "line": 5
+    },
+    {
+      "type": "KEYWORD",
+      "value": "wire",
+      "line": 5
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "we",
+      "line": 5
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 5
+    },
+    {
+      "type": "KEYWORD",
+      "value": "input",
+      "line": 6
+    },
+    {
+      "type": "KEYWORD",
+      "value": "wire",
+      "line": 6
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 6
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "31",
+      "line": 6
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 6
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 6
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 6
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "write_data",
+      "line": 6
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 6
+    },
+    {
+      "type": "KEYWORD",
+      "value": "input",
+      "line": 7
+    },
+    {
+      "type": "KEYWORD",
+      "value": "wire",
+      "line": 7
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "re",
+      "line": 7
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 7
+    },
+    {
+      "type": "KEYWORD",
+      "value": "output",
+      "line": 8
+    },
+    {
+      "type": "KEYWORD",
+      "value": "reg",
+      "line": 8
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 8
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "31",
+      "line": 8
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 8
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 8
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 8
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "read_data",
+      "line": 8
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 9
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 9
+    },
+    {
+      "type": "KEYWORD",
+      "value": "localparam",
+      "line": 13
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ENABLE",
+      "line": 13
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 13
+    },
+    {
+      "type": "NUMBER_BASED",
+      "value": "3'b000",
+      "line": 13
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 13
+    },
+    {
+      "type": "KEYWORD",
+      "value": "localparam",
+      "line": 14
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "COMMAND",
+      "line": 14
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 14
+    },
+    {
+      "type": "NUMBER_BASED",
+      "value": "3'b001",
+      "line": 14
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 14
+    },
+    {
+      "type": "KEYWORD",
+      "value": "localparam",
+      "line": 15
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ADDRESS",
+      "line": 15
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 15
+    },
+    {
+      "type": "NUMBER_BASED",
+      "value": "3'b010",
+      "line": 15
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 15
+    },
+    {
+      "type": "KEYWORD",
+      "value": "localparam",
+      "line": 16
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_IN",
+      "line": 16
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 16
+    },
+    {
+      "type": "NUMBER_BASED",
+      "value": "3'b011",
+      "line": 16
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 16
+    },
+    {
+      "type": "KEYWORD",
+      "value": "localparam",
+      "line": 17
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_OUT",
+      "line": 17
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 17
+    },
+    {
+      "type": "NUMBER_BASED",
+      "value": "3'b100",
+      "line": 17
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 17
+    },
+    {
+      "type": "KEYWORD",
+      "value": "reg",
+      "line": 19
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "enable",
+      "line": 19
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 19
+    },
+    {
+      "type": "KEYWORD",
+      "value": "reg",
+      "line": 20
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 20
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "7",
+      "line": 20
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 20
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 20
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 20
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "command",
+      "line": 20
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 20
+    },
+    {
+      "type": "KEYWORD",
+      "value": "reg",
+      "line": 21
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 21
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "23",
+      "line": 21
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 21
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 21
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 21
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "address",
+      "line": 21
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 21
+    },
+    {
+      "type": "KEYWORD",
+      "value": "reg",
+      "line": 22
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 22
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "31",
+      "line": 22
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 22
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 22
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 22
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "data_in",
+      "line": 22
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 22
+    },
+    {
+      "type": "KEYWORD",
+      "value": "wire",
+      "line": 23
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 23
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "31",
+      "line": 23
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 23
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 23
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 23
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "data_out",
+      "line": 23
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 23
+    },
+    {
+      "type": "KEYWORD",
+      "value": "always",
+      "line": 25
+    },
+    {
+      "type": "OPERATOR",
+      "value": "@",
+      "line": 25
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 25
+    },
+    {
+      "type": "OPERATOR",
+      "value": "*",
+      "line": 25
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 25
+    },
+    {
+      "type": "KEYWORD",
+      "value": "begin",
+      "line": 25
+    },
+    {
+      "type": "KEYWORD",
+      "value": "if",
+      "line": 26
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 26
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "rst",
+      "line": 26
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 26
+    },
+    {
+      "type": "KEYWORD",
+      "value": "begin",
+      "line": 26
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "enable",
+      "line": 27
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 27
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 27
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 27
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "command",
+      "line": 28
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 28
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 28
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 28
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "address",
+      "line": 29
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 29
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 29
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 29
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "data_in",
+      "line": 30
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 30
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 30
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 30
+    },
+    {
+      "type": "KEYWORD",
+      "value": "end",
+      "line": 31
+    },
+    {
+      "type": "KEYWORD",
+      "value": "else",
+      "line": 32
+    },
+    {
+      "type": "KEYWORD",
+      "value": "begin",
+      "line": 32
+    },
+    {
+      "type": "KEYWORD",
+      "value": "case",
+      "line": 33
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 33
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "addr",
+      "line": 33
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 33
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ENABLE",
+      "line": 34
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 34
+    },
+    {
+      "type": "KEYWORD",
+      "value": "begin",
+      "line": 34
+    },
+    {
+      "type": "KEYWORD",
+      "value": "if",
+      "line": 35
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 35
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "we",
+      "line": 35
+    },
+    {
+      "type": "OPERATOR",
+      "value": "==",
+      "line": 35
+    },
+    {
+      "type": "NUMBER_BASED",
+      "value": "1'b1",
+      "line": 35
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 35
+    },
+    {
+      "type": "KEYWORD",
+      "value": "begin",
+      "line": 35
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "enable",
+      "line": 36
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 36
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "write_data",
+      "line": 36
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 36
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 36
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 36
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 36
+    },
+    {
+      "type": "KEYWORD",
+      "value": "end",
+      "line": 37
+    },
+    {
+      "type": "KEYWORD",
+      "value": "end",
+      "line": 38
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "COMMAND",
+      "line": 39
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 39
+    },
+    {
+      "type": "KEYWORD",
+      "value": "begin",
+      "line": 39
+    },
+    {
+      "type": "KEYWORD",
+      "value": "if",
+      "line": 40
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 40
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "we",
+      "line": 40
+    },
+    {
+      "type": "OPERATOR",
+      "value": "==",
+      "line": 40
+    },
+    {
+      "type": "NUMBER_BASED",
+      "value": "1'b1",
+      "line": 40
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 40
+    },
+    {
+      "type": "KEYWORD",
+      "value": "begin",
+      "line": 40
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "command",
+      "line": 41
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 41
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "write_data",
+      "line": 41
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 41
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "7",
+      "line": 41
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 41
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 41
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 41
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 41
+    },
+    {
+      "type": "KEYWORD",
+      "value": "end",
+      "line": 42
+    },
+    {
+      "type": "KEYWORD",
+      "value": "end",
+      "line": 43
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ADDRESS",
+      "line": 44
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 44
+    },
+    {
+      "type": "KEYWORD",
+      "value": "begin",
+      "line": 44
+    },
+    {
+      "type": "KEYWORD",
+      "value": "if",
+      "line": 45
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 45
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "we",
+      "line": 45
+    },
+    {
+      "type": "OPERATOR",
+      "value": "==",
+      "line": 45
+    },
+    {
+      "type": "NUMBER_BASED",
+      "value": "1'b1",
+      "line": 45
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 45
+    },
+    {
+      "type": "KEYWORD",
+      "value": "begin",
+      "line": 45
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "address",
+      "line": 46
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 46
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "write_data",
+      "line": 46
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 46
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "23",
+      "line": 46
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 46
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 46
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 46
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 46
+    },
+    {
+      "type": "KEYWORD",
+      "value": "end",
+      "line": 47
+    },
+    {
+      "type": "KEYWORD",
+      "value": "end",
+      "line": 48
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_IN",
+      "line": 49
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 49
+    },
+    {
+      "type": "KEYWORD",
+      "value": "begin",
+      "line": 49
+    },
+    {
+      "type": "KEYWORD",
+      "value": "if",
+      "line": 50
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 50
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "we",
+      "line": 50
+    },
+    {
+      "type": "OPERATOR",
+      "value": "==",
+      "line": 50
+    },
+    {
+      "type": "NUMBER_BASED",
+      "value": "1'b1",
+      "line": 50
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 50
+    },
+    {
+      "type": "KEYWORD",
+      "value": "begin",
+      "line": 50
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "data_in",
+      "line": 51
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 51
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "write_data",
+      "line": 51
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 51
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "31",
+      "line": 51
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 51
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 51
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 51
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 51
+    },
+    {
+      "type": "KEYWORD",
+      "value": "end",
+      "line": 52
+    },
+    {
+      "type": "KEYWORD",
+      "value": "end",
+      "line": 53
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_OUT",
+      "line": 54
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 54
+    },
+    {
+      "type": "KEYWORD",
+      "value": "begin",
+      "line": 54
+    },
+    {
+      "type": "KEYWORD",
+      "value": "if",
+      "line": 55
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 55
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "re",
+      "line": 55
+    },
+    {
+      "type": "OPERATOR",
+      "value": "==",
+      "line": 55
+    },
+    {
+      "type": "NUMBER_BASED",
+      "value": "1'b1",
+      "line": 55
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 55
+    },
+    {
+      "type": "KEYWORD",
+      "value": "begin",
+      "line": 55
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "read_data",
+      "line": 56
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 56
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "data_out",
+      "line": 56
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 56
+    },
+    {
+      "type": "KEYWORD",
+      "value": "end",
+      "line": 57
+    },
+    {
+      "type": "KEYWORD",
+      "value": "end",
+      "line": 58
+    },
+    {
+      "type": "KEYWORD",
+      "value": "endcase",
+      "line": 60
+    },
+    {
+      "type": "KEYWORD",
+      "value": "end",
+      "line": 61
+    },
+    {
+      "type": "KEYWORD",
+      "value": "end",
+      "line": 62
+    },
+    {
+      "type": "KEYWORD",
+      "value": "wire",
+      "line": 66
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "cs",
+      "line": 66
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 66
+    },
+    {
+      "type": "KEYWORD",
+      "value": "wire",
+      "line": 67
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "sck",
+      "line": 67
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 67
+    },
+    {
+      "type": "KEYWORD",
+      "value": "wire",
+      "line": 68
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "mosi",
+      "line": 68
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 68
+    },
+    {
+      "type": "KEYWORD",
+      "value": "wire",
+      "line": 69
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "miso",
+      "line": 69
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 69
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "spi_master",
+      "line": 71
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "uut_master",
+      "line": 71
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 71
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 72
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "clk",
+      "line": 72
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 72
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "clk",
+      "line": 72
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 72
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 72
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 73
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "rst",
+      "line": 73
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 73
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "rst",
+      "line": 73
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 73
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 73
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 74
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "en",
+      "line": 74
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 74
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "enable",
+      "line": 74
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 74
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 74
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 75
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "cs",
+      "line": 75
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 75
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "cs",
+      "line": 75
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 75
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 75
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 76
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "sck",
+      "line": 76
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 76
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "sck",
+      "line": 76
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 76
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 76
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 77
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ext_command_in",
+      "line": 77
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 77
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "command",
+      "line": 77
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 77
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 77
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 78
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ext_address_in",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 78
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "address",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 79
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ext_data_in",
+      "line": 79
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 79
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "data_in",
+      "line": 79
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 79
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 79
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 80
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "mosi",
+      "line": 80
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 80
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "mosi",
+      "line": 80
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 80
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 80
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 81
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "miso",
+      "line": 81
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 81
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "miso",
+      "line": 81
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 81
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 81
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 82
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ext_data_out",
+      "line": 82
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 82
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "data_out",
+      "line": 82
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 82
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 83
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 83
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "spi_slave",
+      "line": 85
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "uut_slave",
+      "line": 85
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 85
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 86
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "clk",
+      "line": 86
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 86
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "clk",
+      "line": 86
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 86
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 86
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 87
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "rst",
+      "line": 87
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 87
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "rst",
+      "line": 87
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 87
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 87
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 88
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "cs",
+      "line": 88
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 88
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "cs",
+      "line": 88
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 88
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 88
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 89
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "sck",
+      "line": 89
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 89
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "sck",
+      "line": 89
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 89
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 89
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 90
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "mosi",
+      "line": 90
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 90
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "mosi",
+      "line": 90
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 90
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 90
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 91
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "miso",
+      "line": 91
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 91
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "miso",
+      "line": 91
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 91
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 92
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 92
+    },
+    {
+      "type": "KEYWORD",
+      "value": "endmodule",
+      "line": 94
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "protocol": "spi",
+  "module_name": "spi",
+  "parameters": [
+    {
+      "name": "ENABLE",
+      "value": "3'b000"
+    },
+    {
+      "name": "COMMAND",
+      "value": "3'b001"
+    },
+    {
+      "name": "ADDRESS",
+      "value": "3'b010"
+    },
+    {
+      "name": "DATA_IN",
+      "value": "3'b011"
+    },
+    {
+      "name": "DATA_OUT",
+      "value": "3'b100"
+    }
+  ],
+  "ports": [
+    {
+      "name": "clk",
+      "direction": "input",
+      "width": 1
+    },
+    {
+      "name": "rst",
+      "direction": "input",
+      "width": 1
+    },
+    {
+      "name": "addr",
+      "direction": "input",
+      "width": 3
+    },
+    {
+      "name": "we",
+      "direction": "input",
+      "width": 1
+    },
+    {
+      "name": "write_data",
+      "direction": "input",
+      "width": 32
+    },
+    {
+      "name": "re",
+      "direction": "input",
+      "width": 1
+    },
+    {
+      "name": "read_data",
+      "direction": "output",
+      "width": 32
+    }
+  ],
+  "submodule_instances": [
+    {
+      "module_type": "spi_master",
+      "instance_name": "uut_master"
+    },
+    {
+      "module_type": "spi_slave",
+      "instance_name": "uut_slave"
+    }
+  ],
+  "always_blocks": [
+    {
+      "type": "always",
+      "sensitivity": "@(*)",
+      "is_fsm_candidate": false
+    }
+  ],
+  "detected_state_names": []
+}

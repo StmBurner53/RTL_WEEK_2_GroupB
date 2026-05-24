@@ -1,0 +1,32 @@
+{
+  "protocol": "SPI",
+  "clocks": [
+    {
+      "name": "clk",
+      "direction": "input",
+      "usage": []
+    }
+  ],
+  "resets": [
+    {
+      "name": "rst",
+      "polarity": "active_high",
+      "type": "synchronous",
+      "in_sensitivity_list": false,
+      "sample_reset_values": []
+    }
+  ],
+  "always_ff_blocks": [
+    {
+      "sensitivity": "*",
+      "reset_type": "synchronous",
+      "body_preview": "if (rst) begin\n            enable = 0;\n            command = 0;\n            address = 0;\n            data_in = 0;"
+    }
+  ],
+  "summary": {
+    "clock_count": 1,
+    "reset_count": 1,
+    "reset_type": "synchronous",
+    "always_ff_block_count": 1
+  }
+}

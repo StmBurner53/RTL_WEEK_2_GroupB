@@ -1,0 +1,4101 @@
+{
+  "protocol": "ahb",
+  "total_tokens": 819,
+  "tokens": [
+    {
+      "type": "KEYWORD",
+      "value": "module",
+      "line": 1
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "AHB_DUT",
+      "line": 1
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 1
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hclk",
+      "line": 1
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 1
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hreset",
+      "line": 1
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 1
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_start_0",
+      "line": 2
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 2
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hburst",
+      "line": 2
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 2
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_haddr_0",
+      "line": 2
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 2
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hwrite_0",
+      "line": 2
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 2
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hsize_0",
+      "line": 2
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 2
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hwdata_0",
+      "line": 2
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 2
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hrdata_m0",
+      "line": 2
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 2
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hready",
+      "line": 3
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 3
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 3
+    },
+    {
+      "type": "KEYWORD",
+      "value": "parameter",
+      "line": 6
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ADDR_WIDTH",
+      "line": 6
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 6
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "32",
+      "line": 6
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 6
+    },
+    {
+      "type": "KEYWORD",
+      "value": "parameter",
+      "line": 7
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 7
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 7
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "32",
+      "line": 7
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 7
+    },
+    {
+      "type": "KEYWORD",
+      "value": "parameter",
+      "line": 8
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "MEMORY_DEPTH",
+      "line": 8
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 8
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "512",
+      "line": 8
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 8
+    },
+    {
+      "type": "KEYWORD",
+      "value": "parameter",
+      "line": 9
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "SLAVE_COUNT",
+      "line": 9
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 9
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "2",
+      "line": 9
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 9
+    },
+    {
+      "type": "KEYWORD",
+      "value": "parameter",
+      "line": 10
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "WAIT_WRITE",
+      "line": 10
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 10
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 10
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 10
+    },
+    {
+      "type": "KEYWORD",
+      "value": "parameter",
+      "line": 11
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "WAIT_READ",
+      "line": 11
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 11
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 11
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 11
+    },
+    {
+      "type": "KEYWORD",
+      "value": "parameter",
+      "line": 13
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "REGISTER_SELECT_BITS",
+      "line": 13
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 13
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "12",
+      "line": 13
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 13
+    },
+    {
+      "type": "KEYWORD",
+      "value": "parameter",
+      "line": 14
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "SLAVE_SELECT_BITS",
+      "line": 14
+    },
+    {
+      "type": "OPERATOR",
+      "value": "=",
+      "line": 14
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "20",
+      "line": 14
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 14
+    },
+    {
+      "type": "KEYWORD",
+      "value": "input",
+      "line": 17
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 17
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hclk",
+      "line": 17
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 17
+    },
+    {
+      "type": "KEYWORD",
+      "value": "input",
+      "line": 18
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 18
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hreset",
+      "line": 18
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 18
+    },
+    {
+      "type": "KEYWORD",
+      "value": "input",
+      "line": 20
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 20
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_start_0",
+      "line": 20
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 20
+    },
+    {
+      "type": "KEYWORD",
+      "value": "input",
+      "line": 21
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 21
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 21
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "2",
+      "line": 21
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 21
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 21
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 21
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hburst",
+      "line": 21
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 21
+    },
+    {
+      "type": "KEYWORD",
+      "value": "input",
+      "line": 22
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 22
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 22
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ADDR_WIDTH",
+      "line": 22
+    },
+    {
+      "type": "OPERATOR",
+      "value": "-",
+      "line": 22
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "1",
+      "line": 22
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 22
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 22
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 22
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_haddr_0",
+      "line": 22
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 22
+    },
+    {
+      "type": "KEYWORD",
+      "value": "input",
+      "line": 23
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 23
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hwrite_0",
+      "line": 23
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 23
+    },
+    {
+      "type": "KEYWORD",
+      "value": "input",
+      "line": 24
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 24
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 24
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "2",
+      "line": 24
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 24
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 24
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 24
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hsize_0",
+      "line": 24
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 24
+    },
+    {
+      "type": "KEYWORD",
+      "value": "input",
+      "line": 25
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 25
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 25
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 25
+    },
+    {
+      "type": "OPERATOR",
+      "value": "-",
+      "line": 25
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "1",
+      "line": 25
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 25
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 25
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 25
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hwdata_0",
+      "line": 25
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 25
+    },
+    {
+      "type": "KEYWORD",
+      "value": "output",
+      "line": 28
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 28
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 28
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 28
+    },
+    {
+      "type": "OPERATOR",
+      "value": "-",
+      "line": 28
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "1",
+      "line": 28
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 28
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 28
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 28
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hrdata_m0",
+      "line": 28
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 28
+    },
+    {
+      "type": "KEYWORD",
+      "value": "output",
+      "line": 29
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 29
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hready",
+      "line": 29
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 29
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 32
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 32
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ADDR_WIDTH",
+      "line": 32
+    },
+    {
+      "type": "OPERATOR",
+      "value": "-",
+      "line": 32
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "1",
+      "line": 32
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 32
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 32
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 32
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hadder_0",
+      "line": 32
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 32
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 33
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hwrite_0",
+      "line": 33
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 33
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 34
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 34
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "2",
+      "line": 34
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 34
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 34
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 34
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hsize_0",
+      "line": 34
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 34
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 35
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 35
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "1",
+      "line": 35
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 35
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 35
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 35
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "htrans_0",
+      "line": 35
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 35
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 36
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 36
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 36
+    },
+    {
+      "type": "OPERATOR",
+      "value": "-",
+      "line": 36
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "1",
+      "line": 36
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 36
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 36
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 36
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hwdata_0",
+      "line": 36
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 36
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 38
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hreadyout_0",
+      "line": 38
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 38
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 39
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hresp_0",
+      "line": 39
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 39
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 40
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 40
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 40
+    },
+    {
+      "type": "OPERATOR",
+      "value": "-",
+      "line": 40
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "1",
+      "line": 40
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 40
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 40
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 40
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hrdata_0",
+      "line": 40
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 40
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 42
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hreadyout_1",
+      "line": 42
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 42
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 43
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hresp_1",
+      "line": 43
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 43
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 44
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 44
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 44
+    },
+    {
+      "type": "OPERATOR",
+      "value": "-",
+      "line": 44
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "1",
+      "line": 44
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 44
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 44
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 44
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hrdata_1",
+      "line": 44
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 44
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 46
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hreadyout_2",
+      "line": 46
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 46
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 47
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hresp_2",
+      "line": 47
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 47
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 48
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 48
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 48
+    },
+    {
+      "type": "OPERATOR",
+      "value": "-",
+      "line": 48
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "1",
+      "line": 48
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 48
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 48
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 48
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hrdata_2",
+      "line": 48
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 48
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 50
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hresp",
+      "line": 50
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 50
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 51
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 51
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 51
+    },
+    {
+      "type": "OPERATOR",
+      "value": "-",
+      "line": 51
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "1",
+      "line": 51
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 51
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 51
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 51
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hrdata",
+      "line": 51
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 51
+    },
+    {
+      "type": "KEYWORD",
+      "value": "logic",
+      "line": 52
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 52
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "SLAVE_COUNT",
+      "line": 52
+    },
+    {
+      "type": "OPERATOR",
+      "value": "-",
+      "line": 52
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "1",
+      "line": 52
+    },
+    {
+      "type": "PUNCT",
+      "value": ":",
+      "line": 52
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 52
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 52
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hsel",
+      "line": 52
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 52
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "AHB_master",
+      "line": 57
+    },
+    {
+      "type": "OPERATOR",
+      "value": "#",
+      "line": 57
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 57
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 57
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ADDR_WIDTH",
+      "line": 57
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 57
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ADDR_WIDTH",
+      "line": 57
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 57
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 57
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 57
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 57
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 57
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 57
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 57
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 57
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "mo",
+      "line": 57
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 57
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 57
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hclk",
+      "line": 57
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 57
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hclk",
+      "line": 57
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 57
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 57
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 58
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hreset",
+      "line": 58
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 58
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hreset",
+      "line": 58
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 58
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 58
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 59
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_start",
+      "line": 59
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 59
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_start_0",
+      "line": 59
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 59
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 59
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 60
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_haddr",
+      "line": 60
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 60
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_haddr_0",
+      "line": 60
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 60
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 60
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 61
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hwrite",
+      "line": 61
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 61
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hwrite_0",
+      "line": 61
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 61
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 61
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 62
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hsize",
+      "line": 62
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 62
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hsize_0",
+      "line": 62
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 62
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 62
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 63
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hwdata",
+      "line": 63
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 63
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hwdata_0",
+      "line": 63
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 63
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 63
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 64
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hready",
+      "line": 64
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 64
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hready",
+      "line": 64
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 64
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 64
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 65
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hresp",
+      "line": 65
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 65
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hresp",
+      "line": 65
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 65
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 65
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 66
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hrdata",
+      "line": 66
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 66
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hrdata",
+      "line": 66
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 66
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 66
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 67
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hburst",
+      "line": 67
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 67
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hburst",
+      "line": 67
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 67
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 67
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 69
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_haddr",
+      "line": 69
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 69
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hadder_0",
+      "line": 69
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 69
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 69
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 70
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hwrite",
+      "line": 70
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 70
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hwrite_0",
+      "line": 70
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 70
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 70
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 71
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hsize",
+      "line": 71
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 71
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hsize_0",
+      "line": 71
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 71
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 71
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 72
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_htrans",
+      "line": 72
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 72
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "htrans_0",
+      "line": 72
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 72
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 72
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 73
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hwdata",
+      "line": 73
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 73
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hwdata_0",
+      "line": 73
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 73
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 73
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 74
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hrdata",
+      "line": 74
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 74
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hrdata_m0",
+      "line": 74
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 74
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 75
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 75
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "AHB_slave",
+      "line": 78
+    },
+    {
+      "type": "OPERATOR",
+      "value": "#",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 78
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ADDR_WIDTH",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 78
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ADDR_WIDTH",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 78
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 78
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 78
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "MEMORY_DEPTH",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 78
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "MEMORY_DEPTH",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 78
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "WAIT_WRITE",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 78
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "WAIT_WRITE",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 78
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "WAIT_READ",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 78
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "WAIT_READ",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 78
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "so",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 78
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hclk",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 78
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hclk",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 78
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 79
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hreset",
+      "line": 79
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 79
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hreset",
+      "line": 79
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 79
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 79
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 80
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hsel",
+      "line": 80
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 80
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hsel",
+      "line": 80
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 80
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "0",
+      "line": 80
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 80
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 80
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 80
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 81
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_haddr",
+      "line": 81
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 81
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hadder_0",
+      "line": 81
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 81
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 81
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 82
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hwrite",
+      "line": 82
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 82
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hwrite_0",
+      "line": 82
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 82
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 82
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 83
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hsize",
+      "line": 83
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 83
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hsize_0",
+      "line": 83
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 83
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 83
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 84
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_htrans",
+      "line": 84
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 84
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "htrans_0",
+      "line": 84
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 84
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 84
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 85
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hreadyin",
+      "line": 85
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 85
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hready",
+      "line": 85
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 85
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 85
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 86
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hwdata",
+      "line": 86
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 86
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hwdata_0",
+      "line": 86
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 86
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 86
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 88
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hreadyout",
+      "line": 88
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 88
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hreadyout_0",
+      "line": 88
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 88
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 88
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 89
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hresp",
+      "line": 89
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 89
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hresp_0",
+      "line": 89
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 89
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 89
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 90
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hrdata",
+      "line": 90
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 90
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hrdata_0",
+      "line": 90
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 90
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 91
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 91
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "AHB_slave",
+      "line": 94
+    },
+    {
+      "type": "OPERATOR",
+      "value": "#",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 94
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ADDR_WIDTH",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 94
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ADDR_WIDTH",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 94
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 94
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 94
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "MEMORY_DEPTH",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 94
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "MEMORY_DEPTH",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 94
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "WAIT_WRITE",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 94
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "WAIT_WRITE",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 94
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "WAIT_READ",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 94
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "WAIT_READ",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 94
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "s1",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 94
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hclk",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 94
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hclk",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 94
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 95
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hreset",
+      "line": 95
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 95
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hreset",
+      "line": 95
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 95
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 95
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 96
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hsel",
+      "line": 96
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 96
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hsel",
+      "line": 96
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 96
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "1",
+      "line": 96
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 96
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 96
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 96
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 97
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_haddr",
+      "line": 97
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 97
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hadder_0",
+      "line": 97
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 97
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 97
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 98
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hwrite",
+      "line": 98
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 98
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hwrite_0",
+      "line": 98
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 98
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 98
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 99
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hsize",
+      "line": 99
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 99
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hsize_0",
+      "line": 99
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 99
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 99
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 100
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_htrans",
+      "line": 100
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 100
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "htrans_0",
+      "line": 100
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 100
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 100
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 101
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hreadyin",
+      "line": 101
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 101
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hready",
+      "line": 101
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 101
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 101
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 102
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hwdata",
+      "line": 102
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 102
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hwdata_0",
+      "line": 102
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 102
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 102
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 104
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hreadyout",
+      "line": 104
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 104
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hreadyout_1",
+      "line": 104
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 104
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 104
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 105
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hresp",
+      "line": 105
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 105
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hresp_1",
+      "line": 105
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 105
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 105
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 106
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hrdata",
+      "line": 106
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 106
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hrdata_1",
+      "line": 106
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 106
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 107
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 107
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "AHB_slave",
+      "line": 110
+    },
+    {
+      "type": "OPERATOR",
+      "value": "#",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 110
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ADDR_WIDTH",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 110
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ADDR_WIDTH",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 110
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 110
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 110
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "MEMORY_DEPTH",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 110
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "MEMORY_DEPTH",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 110
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "WAIT_WRITE",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 110
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "WAIT_WRITE",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 110
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "WAIT_READ",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 110
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "WAIT_READ",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 110
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "s2",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 110
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hclk",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 110
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hclk",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 110
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 111
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hreset",
+      "line": 111
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 111
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hreset",
+      "line": 111
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 111
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 111
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 112
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hsel",
+      "line": 112
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 112
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hsel",
+      "line": 112
+    },
+    {
+      "type": "PUNCT",
+      "value": "[",
+      "line": 112
+    },
+    {
+      "type": "NUMBER_INT",
+      "value": "2",
+      "line": 112
+    },
+    {
+      "type": "PUNCT",
+      "value": "]",
+      "line": 112
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 112
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 112
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 113
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_haddr",
+      "line": 113
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 113
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hadder_0",
+      "line": 113
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 113
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 113
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 114
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hwrite",
+      "line": 114
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 114
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hwrite_0",
+      "line": 114
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 114
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 114
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 115
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hsize",
+      "line": 115
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 115
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hsize_0",
+      "line": 115
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 115
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 115
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 116
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_htrans",
+      "line": 116
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 116
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "htrans_0",
+      "line": 116
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 116
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 116
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 117
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hreadyin",
+      "line": 117
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 117
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hready",
+      "line": 117
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 117
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 117
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 118
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hwdata",
+      "line": 118
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 118
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hwdata_0",
+      "line": 118
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 118
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 118
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 120
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hreadyout",
+      "line": 120
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 120
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hreadyout_2",
+      "line": 120
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 120
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 120
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 121
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hresp",
+      "line": 121
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 121
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hresp_2",
+      "line": 121
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 121
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 121
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 122
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hrdata",
+      "line": 122
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 122
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hrdata_2",
+      "line": 122
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 122
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 123
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 123
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "AHB_IF",
+      "line": 127
+    },
+    {
+      "type": "OPERATOR",
+      "value": "#",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 127
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ADDR_WIDTH",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 127
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "ADDR_WIDTH",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 127
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 127
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "DATA_WIDTH",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 127
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "SLAVE_COUNT",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 127
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "SLAVE_COUNT",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 127
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "f0",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 127
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hclk",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 127
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hclk",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 127
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 128
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hreset",
+      "line": 128
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 128
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hreset",
+      "line": 128
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 128
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 128
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 129
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_haddr",
+      "line": 129
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 129
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hadder_0",
+      "line": 129
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 129
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 129
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 131
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hresp_0",
+      "line": 131
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 131
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hresp_0",
+      "line": 131
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 131
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 131
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 132
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hrdata_0",
+      "line": 132
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 132
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hrdata_0",
+      "line": 132
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 132
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 132
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 133
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hready_0",
+      "line": 133
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 133
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hreadyout_0",
+      "line": 133
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 133
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 133
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 135
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hresp_1",
+      "line": 135
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 135
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hresp_1",
+      "line": 135
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 135
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 135
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 136
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hrdata_1",
+      "line": 136
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 136
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hrdata_1",
+      "line": 136
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 136
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 136
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 137
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hready_1",
+      "line": 137
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 137
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hreadyout_1",
+      "line": 137
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 137
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 137
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 139
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hresp_2",
+      "line": 139
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 139
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hresp_2",
+      "line": 139
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 139
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 139
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 140
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hrdata_2",
+      "line": 140
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 140
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hrdata_2",
+      "line": 140
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 140
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 140
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 141
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "i_hready_2",
+      "line": 141
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 141
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hreadyout_2",
+      "line": 141
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 141
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 141
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 143
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_sel",
+      "line": 143
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 143
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hsel",
+      "line": 143
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 143
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 143
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 144
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hrdata",
+      "line": 144
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 144
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hrdata",
+      "line": 144
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 144
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 144
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 145
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hresp",
+      "line": 145
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 145
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "hresp",
+      "line": 145
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 145
+    },
+    {
+      "type": "PUNCT",
+      "value": ",",
+      "line": 145
+    },
+    {
+      "type": "PUNCT",
+      "value": ".",
+      "line": 146
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hready",
+      "line": 146
+    },
+    {
+      "type": "PUNCT",
+      "value": "(",
+      "line": 146
+    },
+    {
+      "type": "IDENTIFIER",
+      "value": "o_hready",
+      "line": 146
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 146
+    },
+    {
+      "type": "PUNCT",
+      "value": ")",
+      "line": 147
+    },
+    {
+      "type": "PUNCT",
+      "value": ";",
+      "line": 147
+    },
+    {
+      "type": "KEYWORD",
+      "value": "endmodule",
+      "line": 149
+    }
+  ]
+}

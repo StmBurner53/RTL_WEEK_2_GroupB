@@ -1,0 +1,99 @@
+{
+  "schema_version": "0.1",
+  "protocol": "SPI",
+  "generated_by": "ir_builder.py",
+  "generated_at": "2026-05-23T04:48:39.136780Z",
+  "top_module": "spi",
+  "submodules": [
+    "spi_master",
+    "spi_slave"
+  ],
+  "parameters": [
+    {
+      "name": "ENABLE",
+      "value": "3'b000"
+    },
+    {
+      "name": "COMMAND",
+      "value": "3'b001"
+    },
+    {
+      "name": "ADDRESS",
+      "value": "3'b010"
+    },
+    {
+      "name": "DATA_IN",
+      "value": "3'b011"
+    },
+    {
+      "name": "DATA_OUT",
+      "value": "3'b100"
+    }
+  ],
+  "ports": [
+    {
+      "name": "clk",
+      "direction": "input",
+      "width": 1,
+      "role": "clock"
+    },
+    {
+      "name": "rst",
+      "direction": "input",
+      "width": 1,
+      "role": "reset",
+      "polarity": "active_high"
+    },
+    {
+      "name": "addr",
+      "direction": "input",
+      "width": 3,
+      "role": "address"
+    },
+    {
+      "name": "we",
+      "direction": "input",
+      "width": 1,
+      "role": "data"
+    },
+    {
+      "name": "write_data",
+      "direction": "input",
+      "width": 32,
+      "role": "control"
+    },
+    {
+      "name": "re",
+      "direction": "input",
+      "width": 1,
+      "role": "data"
+    },
+    {
+      "name": "read_data",
+      "direction": "output",
+      "width": 32,
+      "role": "control"
+    }
+  ],
+  "fsm": {
+    "master": [],
+    "slave": []
+  },
+  "datapath": [
+    "tx_shift_reg",
+    "rx_shift_reg",
+    "bit_cnt",
+    "cmd_reg",
+    "addr_reg",
+    "data_reg"
+  ],
+  "reset": {
+    "signals": [
+      "rst"
+    ],
+    "polarity": "active_high"
+  },
+  "clocks": [
+    "clk"
+  ]
+}

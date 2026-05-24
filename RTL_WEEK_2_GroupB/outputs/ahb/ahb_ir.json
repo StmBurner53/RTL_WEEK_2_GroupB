@@ -1,0 +1,118 @@
+{
+  "schema_version": "0.1",
+  "protocol": "AHB",
+  "generated_by": "ir_builder.py",
+  "generated_at": "2026-05-23T04:48:39.137956Z",
+  "top_module": "AHB_DUT",
+  "submodules": [],
+  "parameters": [
+    {
+      "name": "ADDR_WIDTH",
+      "value": "32"
+    },
+    {
+      "name": "DATA_WIDTH",
+      "value": "32"
+    },
+    {
+      "name": "MEMORY_DEPTH",
+      "value": "512"
+    },
+    {
+      "name": "SLAVE_COUNT",
+      "value": "2"
+    },
+    {
+      "name": "WAIT_WRITE",
+      "value": "0"
+    },
+    {
+      "name": "WAIT_READ",
+      "value": "0"
+    },
+    {
+      "name": "REGISTER_SELECT_BITS",
+      "value": "12"
+    },
+    {
+      "name": "SLAVE_SELECT_BITS",
+      "value": "20"
+    }
+  ],
+  "ports": [
+    {
+      "name": "i_hclk",
+      "direction": "input",
+      "width": 1,
+      "role": "clock"
+    },
+    {
+      "name": "i_hreset",
+      "direction": "input",
+      "width": 1,
+      "role": "reset",
+      "polarity": "active_high"
+    },
+    {
+      "name": "i_start_0",
+      "direction": "input",
+      "width": 1,
+      "role": "control"
+    },
+    {
+      "name": "i_hburst",
+      "direction": "input",
+      "width": 3,
+      "role": "reset",
+      "polarity": "active_high"
+    },
+    {
+      "name": "i_hwrite_0",
+      "direction": "input",
+      "width": 1,
+      "role": "control"
+    },
+    {
+      "name": "i_hsize_0",
+      "direction": "input",
+      "width": 3,
+      "role": "control"
+    },
+    {
+      "name": "o_hready",
+      "direction": "output",
+      "width": 1,
+      "role": "control"
+    },
+    {
+      "name": "to",
+      "direction": "output",
+      "width": 1,
+      "role": "data"
+    }
+  ],
+  "fsm": {
+    "master": [
+      "IDLE",
+      "BUSY"
+    ]
+  },
+  "datapath": [
+    "haddr_reg",
+    "hwdata_reg",
+    "hrdata_reg",
+    "burst_cnt",
+    "beat_cnt",
+    "state_reg"
+  ],
+  "reset": {
+    "signals": [
+      "i_hreset",
+      "i_hburst"
+    ],
+    "polarity": "active_high"
+  },
+  "clocks": [
+    "i_hclk"
+  ]
+}
